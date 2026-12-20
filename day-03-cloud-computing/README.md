@@ -4,9 +4,9 @@
 
 Distinguish common cloud service models and connect the responsibility boundaries to a small Bash program with success and failure paths.
 
-## Learning-source scope
+## Topics covered
 
-The concept diagnostic for this milestone was grounded in the official Miseacademy Day 3 portal questions for **Introduction to Cloud Computing**. The separate trainer video was blocked by YouTube's automated bot check, and the presentation required an authorized Google session. This page therefore does not claim full coverage of the trainer's video or slides.
+On-premises, Infrastructure as a Service (IaaS), Platform as a Service (PaaS), Software as a Service (SaaS), and who manages which layer in each model.
 
 ## Key models
 

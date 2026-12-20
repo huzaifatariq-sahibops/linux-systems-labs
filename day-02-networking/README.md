@@ -4,9 +4,9 @@
 
 Connect basic networking concepts to observable Linux commands: name resolution, interfaces, routes, ports, loopback access, HTTP, HTTPS, and the Secure Shell (SSH) client.
 
-## Learning-source scope
+## Topics covered
 
-The concept check for this milestone was grounded in the official Day 2 portal questions and verified with this lab. The separate video transcript and presentation were not accessible during review, so this page does not claim to reproduce their specific wording or complete coverage.
+DNS name resolution, network interfaces and routes, private and loopback addresses, ports and listening sockets, HTTP and HTTPS, and the SSH client.
 
 ## Part 1 — Create the test resource
 

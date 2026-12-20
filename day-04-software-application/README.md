@@ -4,9 +4,9 @@
 
 Connect a browser-facing frontend, a Python backend, and persistent database storage in one small local application.
 
-## Learning-source scope
+## Topics covered
 
-The concept diagnostic for this milestone was grounded in the official Miseacademy Day 4 portal questions for **Software, Apps, and Infrastructure**. The trainer video was blocked by YouTube's automated bot check, and the presentation required an authorized Google session. This page therefore does not claim full coverage of the trainer's video or slides.
+Software, applications and infrastructure: how a browser frontend, a Python backend and a database work together.
 
 ## Application flow
 
