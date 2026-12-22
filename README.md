@@ -72,7 +72,3 @@ Every completed lab should include:
 4. troubleshooting notes when something goes wrong.
 
 Machine names, public IP addresses, credentials, tokens, and unrelated home-directory listings are excluded from published evidence.
-
-## AI assistance disclosure
-
-I performed the terminal lab and supplied its output. SAHIB, my AI learning assistant, helped structure and edit the documentation, redact private device information, and check that the claims match the evidence. AI assistance is not presented as independent hands-on work.

@@ -77,7 +77,3 @@ See the [sanitized terminal evidence](evidence/terminal-output.txt).
 The displayed boundaries are a beginner-friendly model. Real cloud security remains a shared responsibility: customers still control areas such as identities, access, configuration, and their data even when the provider manages more of the technology stack.
 
 This script is a learning artifact, not a cloud deployment or a claim of professional cloud-engineering experience.
-
-## AI assistance disclosure
-
-I created and ran the script in my Ubuntu/WSL environment and supplied the terminal output. SAHIB, my AI learning assistant, provided the guided exercise, checked my understanding through MCQs, helped sanitize the evidence, and structured this documentation.

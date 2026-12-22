@@ -69,7 +69,3 @@ A browser also requested `/favicon.ico`, which returned `404` because this learn
 ## Scope and limitations
 
 This is a local learning application, not a production web service. It has no authentication, encrypted transport, concurrency design, deployment configuration, input validation, or production security hardening. Its purpose is to demonstrate the frontend-backend-database request path and persistent storage.
-
-## AI assistance disclosure
-
-I created, ran, tested, and corrected the guided application in my Ubuntu/WSL environment and supplied the terminal output. SAHIB, my AI learning assistant, provided the exercise and starter code, checked my understanding through MCQs, identified the copied-line defect, helped sanitize the evidence, and structured this documentation.
